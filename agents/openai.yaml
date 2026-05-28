@@ -1,0 +1,4 @@
+interface:
+  display_name: "政策与数据投资影响评价"
+  short_description: "输入宏观政策或数据，生成大类资产影响评估报告"
+  default_prompt: "Use $政策与数据投资影响评价 to analyze 前四月高技术制造业利润增44.8% and save a Markdown investment impact report."
